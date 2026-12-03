@@ -1,0 +1,171 @@
+/* =========================================================
+   CardSwap — estilos (assets/js/card-swap.js)
+   Baseado no CSS do componente do React Bits, com as cores
+   do portfólio no lugar do tema "dark" original.
+   ========================================================= */
+
+.card-swap {
+  --swap-tile: linear-gradient(180deg, var(--surface-2) 0%, var(--surface) 100%);
+  --swap-tile-edge: rgba(61, 139, 255, 0.16);
+  --swap-tile-highlight: rgba(255, 255, 255, 0.08);
+  --swap-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.85), 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+  --swap-ink: var(--text);
+  --swap-shade: var(--bg);
+
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius);
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.card-swap:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+}
+
+.card-swap-sizer {
+  max-height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+.card-swap-sizer > span {
+  display: block;
+  width: 100%;
+  max-width: var(--swap-stage-w);
+  margin-inline: auto;
+  aspect-ratio: var(--swap-ratio);
+}
+
+.card-swap-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--swap-stage-w);
+  height: var(--swap-stage-h);
+  perspective: 900px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.card-swap-slot {
+  position: absolute;
+  top: var(--swap-oy);
+  left: var(--swap-ox);
+  width: var(--swap-w);
+  height: var(--swap-h);
+  margin: calc(var(--swap-h) / -2) 0 0 calc(var(--swap-w) / -2);
+  border-radius: var(--swap-radius);
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: var(--swap-shadow);
+  pointer-events: auto;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-swap-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  background: var(--swap-shade);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* O cartão de projeto vira o "tile" da pilha */
+.card-swap .card-swap-card {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: inherit;
+  background: var(--swap-tile);
+  color: var(--swap-ink);
+  box-shadow:
+    inset 0 0 0 1px var(--swap-tile-edge),
+    inset 0 1px 0 var(--swap-tile-highlight);
+  transform: none;
+}
+.card-swap .card-swap-card:hover { transform: none; }
+.card-swap-slot[data-front] .card-swap-card {
+  box-shadow:
+    inset 0 0 0 1px rgba(61, 139, 255, 0.4),
+    inset 0 1px 0 var(--swap-tile-highlight);
+}
+
+.card-swap .project-thumb {
+  flex: none;
+  aspect-ratio: auto;
+  height: 130px;
+}
+.card-swap a { -webkit-user-drag: none; }
+
+/* =========================================================
+   Layout da seção de projetos
+   ========================================================= */
+.projects-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.projects-intro {
+  display: grid;
+  gap: 1rem;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+.projects-hint {
+  font-size: 0.9rem;
+  color: var(--text-faint);
+}
+
+.swap-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+.swap-controls[hidden] { display: none; }
+
+.swap-btn {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+.swap-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.swap-counter {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  min-width: 4.5rem;
+  text-align: center;
+}
+.swap-counter [data-swap-current] { color: var(--text); }
+
+@media (max-width: 1024px) {
+  .projects-layout { grid-template-columns: 1fr; }
+  .projects-stack.card-swap { max-width: 640px; margin-inline: auto; }
+}
+
+@media (max-width: 600px) {
+  .card-swap .project-thumb { height: 96px; }
+}

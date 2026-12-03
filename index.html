@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>[SEU NOME] — Estudante de Ciência da Computação</title>
+  <meta name="description" content="Portfólio de [SEU NOME], estudante de Ciência da Computação com curso técnico em Informática, em busca de estágio em TI.">
+  <meta name="theme-color" content="#070b14">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/card-swap.css">
+  <link rel="stylesheet" href="assets/css/glass-icons.css">
+  <link rel="stylesheet" href="assets/css/gooey-nav.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Fundo animado da página inteira (assets/js/terminal-rain.js) -->
+  <canvas class="bg-rain" aria-hidden="true"></canvas>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio" aria-label="Início">
+        <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo-text">[SEU NOME]</span>
+      </a>
+
+      <!-- Menu com pílula "gelatinosa" (assets/js/gooey-nav.js).
+           Computador: barra com os nomes. Celular: barra na parte inferior só com os ícones. -->
+      <nav class="site-nav" aria-label="Navegação principal" data-gooey-nav>
+        <ul id="menu-principal" class="nav-list">
+          <li><a href="#inicio" title="Início">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h4.5v-6h4v6h4.5V9.5"/></svg>
+            Início</a></li>
+          <li><a href="#sobre" title="Sobre">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            Sobre</a></li>
+          <li><a href="#conhecimentos" title="Conhecimentos">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg>
+            Conhecimentos</a></li>
+          <li><a href="#projetos" title="Projetos">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            Projetos</a></li>
+          <li><a href="#formacao" title="Formação">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5ZM6 12v5c3 2 9 2 12 0v-5"/></svg>
+            Formação</a></li>
+          <li><a class="nav-cta" href="#contato" title="Contato">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg>
+            Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ APRESENTAÇÃO ============ -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Em busca de estágio em TI
+          </p>
+
+          <h1 id="hero-titulo" class="hero-title">
+            <span class="hero-greeting">Olá, eu sou</span>
+            <span class="hero-name">[SEU NOME]</span>
+          </h1>
+          <p class="hero-role">Estudante de Ciência da Computação</p>
+
+          <p class="hero-lead">
+            Busco um estágio em TI para aplicar o que aprendo na graduação e no curso técnico
+            em problemas reais — e crescer junto com uma equipe.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">
+              Entrar em contato
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#projetos">Ver projetos</a>
+          </div>
+
+          <p class="hero-tag" aria-hidden="true">&lt;/ estudar. construir. colaborar. /&gt;</p>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Foto: versões otimizadas de assets/img/image.png (o navegador escolhe pelo tamanho da tela) -->
+          <figure class="hero-photo">
+            <img
+              src="assets/img/foto-perfil-1672.jpg"
+              srcset="assets/img/foto-perfil-900.jpg 900w, assets/img/foto-perfil-1672.jpg 1672w"
+              sizes="(max-width: 1024px) 92vw, 600px"
+              width="1672" height="941"
+              alt="Foto de [SEU NOME] em seu espaço de estudos de programação"
+              fetchpriority="high"
+              decoding="async">
+          </figure>
+
+          <div class="seal" aria-hidden="true">
+            <svg viewBox="0 0 200 200" class="seal-ring">
+              <defs>
+                <path id="circulo" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/>
+              </defs>
+              <text><textPath href="#circulo">CIÊNCIA DA COMPUTAÇÃO • ESTÁGIO EM TI • </textPath></text>
+            </svg>
+            <span class="seal-center">&lt;/&gt;</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="facts" aria-label="Resumo">
+          <li><strong>Ciência da Computação</strong><span>Graduação em andamento</span></li>
+          <li><strong>Técnico em Informática</strong><span>Formação técnica</span></li>
+          <li><strong>7 tecnologias</strong><span>Em estudo e prática</span></li>
+          <li><strong>Estágio em TI</strong><span>Objetivo atual</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MIM ============ -->
+    <section id="sobre" class="section" aria-labelledby="sobre-titulo">
+      <div class="container about-grid">
+        <div class="section-head reveal">
+          <p class="eyebrow">01 — Sobre mim</p>
+          <h2 id="sobre-titulo" class="section-title">Formação técnica,<br>base acadêmica</h2>
+        </div>
+
+        <div class="about-text reveal">
+          <p>
+            Sou estudante de Ciência da Computação e tenho curso técnico em Informática.
+            O técnico me deu o primeiro contato prático com a área; a graduação está
+            aprofundando os fundamentos que sustentam o desenvolvimento de software.
+          </p>
+          <p>
+            Hoje estudo desenvolvimento web com HTML, CSS e JavaScript, programação com Python
+            e bancos de dados com SQL, e uso Git e GitHub para versionar o que construo.
+          </p>
+          <p>
+            Procuro um estágio em TI para trabalhar em problemas reais, aprender com
+            profissionais mais experientes e contribuir com a equipe desde o início.
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+        <h3 class="subhead reveal">O que levo para a equipe</h3>
+        <ul class="card-grid card-grid-4">
+          <li class="card reveal">
+            <svg class="card-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z M6 12v5c3 2 9 2 12 0v-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <h4>Base em computação</h4>
+            <p>Graduação em Ciência da Computação somada a uma formação técnica em Informática.</p>
+            <span class="card-num" aria-hidden="true">01</span>
+          </li>
+          <li class="card reveal">
+            <svg class="card-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2Zm0 0A2 2 0 0 0 6 22h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <h4>Vontade de aprender</h4>
+            <p>Quero aprender com quem tem mais experiência e transformar feedback em melhoria.</p>
+            <span class="card-num" aria-hidden="true">02</span>
+          </li>
+          <li class="card reveal">
+            <svg class="card-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h4>Desenvolver projetos</h4>
+            <p>Gosto de tirar ideias do papel: planejar, programar, testar e documentar.</p>
+            <span class="card-num" aria-hidden="true">03</span>
+          </li>
+          <li class="card reveal">
+            <svg class="card-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20M10 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM20 20v-1.5a3.5 3.5 0 0 0-2.5-3.35M15.5 4.15a3.5 3.5 0 0 1 0 6.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <h4>Trabalho em equipe</h4>
+            <p>Uso Git e GitHub para organizar o código e colaborar de forma transparente.</p>
+            <span class="card-num" aria-hidden="true">04</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONHECIMENTOS ============ -->
+    <section id="conhecimentos" class="section section-alt" aria-labelledby="conhecimentos-titulo">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <p class="eyebrow">02 — Conhecimentos</p>
+            <h2 id="conhecimentos-titulo" class="section-title">O que venho estudando</h2>
+          </div>
+          <p class="section-note">Tecnologias que estudo e pratico na graduação, no curso técnico e por conta própria.</p>
+        </div>
+
+        <!-- No celular os cartões viram um carrossel: desliza para o lado (main.js controla os pontos) -->
+        <div class="skills-carousel" data-carousel>
+          <p class="swipe-hint" aria-hidden="true">
+            Deslize para o lado
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </p>
+
+          <ul class="card-grid card-grid-3 skills-track" data-carousel-track tabindex="0" aria-label="Conhecimentos (role para o lado para ver todos)">
+            <li class="card skill-card reveal">
+              <p class="skill-label">Desenvolvimento web</p>
+              <h3>Front-end</h3>
+              <p>Estrutura, estilo e interatividade de páginas.</p>
+              <ul class="tech-icons" aria-label="Tecnologias de desenvolvimento web">
+                <li title="HTML"><img src="assets/img/icons/html5.svg" alt="HTML" width="44" height="44" loading="lazy"></li>
+                <li title="CSS"><img src="assets/img/icons/css3.svg" alt="CSS" width="44" height="44" loading="lazy"></li>
+                <li title="JavaScript"><img src="assets/img/icons/javascript.svg" alt="JavaScript" width="44" height="44" loading="lazy"></li>
+              </ul>
+            </li>
+            <li class="card skill-card reveal">
+              <p class="skill-label">Programação e dados</p>
+              <h3>Lógica e bancos de dados</h3>
+              <p>Programação de uso geral e consultas a bancos relacionais.</p>
+              <ul class="tech-icons" aria-label="Tecnologias de programação e dados">
+                <li title="Python"><img src="assets/img/icons/python.svg" alt="Python" width="44" height="44" loading="lazy"></li>
+                <li title="SQL"><img src="assets/img/icons/sql.svg" alt="SQL" width="44" height="44" loading="lazy"></li>
+              </ul>
+            </li>
+            <li class="card skill-card reveal">
+              <p class="skill-label">Ferramentas</p>
+              <h3>Versionamento e colaboração</h3>
+              <p>Controle de versões e hospedagem de código.</p>
+              <ul class="tech-icons" aria-label="Ferramentas de versionamento">
+                <li title="Git"><img src="assets/img/icons/git.svg" alt="Git" width="44" height="44" loading="lazy"></li>
+                <li title="GitHub"><img src="assets/img/icons/github.svg" alt="GitHub" width="44" height="44" loading="lazy"></li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="carousel-dots" data-carousel-dots aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section id="projetos" class="section" aria-labelledby="projetos-titulo">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <p class="eyebrow">03 — Projetos</p>
+            <h2 id="projetos-titulo" class="section-title">Projetos</h2>
+          </div>
+          <a class="link-arrow" href="[LINK DO GITHUB]">
+            Ver todos no GitHub
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="projects-layout">
+          <div class="projects-intro reveal">
+            <p>Uma seleção dos projetos desenvolvidos durante os estudos.</p>
+            <p class="projects-hint" hidden>Arraste o cartão da frente, use as setas ou clique em um cartão ao fundo para vê-lo.</p>
+
+            <div class="swap-controls" hidden>
+              <button class="swap-btn" type="button" data-swap-prev aria-label="Projeto anterior">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="swap-counter" aria-live="polite"><span data-swap-current>01</span> / <span data-swap-total>03</span></p>
+              <button class="swap-btn" type="button" data-swap-next aria-label="Próximo projeto">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+        <!--
+          COMO PREENCHER: copie um <article class="project-card"> para cada projeto
+          e substitua os marcadores entre colchetes. Apague os cartões que não usar.
+          O empilhamento animado (assets/js/card-swap.js) se ajusta sozinho
+          à quantidade de cartões.
+        -->
+        <div class="card-grid card-grid-3 projects-stack reveal" data-card-swap aria-label="Projetos">
+          <article class="card project-card">
+            <div class="project-thumb" aria-hidden="true"><span>01</span></div>
+            <h3>[NOME DO PROJETO]</h3>
+            <dl class="project-meta">
+              <dt>Objetivo</dt>
+              <dd>[OBJETIVO DO PROJETO]</dd>
+              <dt>Tecnologias</dt>
+              <dd>[TECNOLOGIAS UTILIZADAS]</dd>
+            </dl>
+            <p>[DESCRIÇÃO BREVE: o que o projeto faz, qual foi a sua parte e o que você aprendeu.]</p>
+            <div class="project-links">
+              <a href="[LINK DO REPOSITÓRIO]">Repositório</a>
+              <a href="[LINK DA DEMONSTRAÇÃO]">Demonstração</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-thumb" aria-hidden="true"><span>02</span></div>
+            <h3>[NOME DO PROJETO]</h3>
+            <dl class="project-meta">
+              <dt>Objetivo</dt>
+              <dd>[OBJETIVO DO PROJETO]</dd>
+              <dt>Tecnologias</dt>
+              <dd>[TECNOLOGIAS UTILIZADAS]</dd>
+            </dl>
+            <p>[DESCRIÇÃO BREVE: o que o projeto faz, qual foi a sua parte e o que você aprendeu.]</p>
+            <div class="project-links">
+              <a href="[LINK DO REPOSITÓRIO]">Repositório</a>
+              <a href="[LINK DA DEMONSTRAÇÃO]">Demonstração</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-thumb" aria-hidden="true"><span>03</span></div>
+            <h3>[NOME DO PROJETO]</h3>
+            <dl class="project-meta">
+              <dt>Objetivo</dt>
+              <dd>[OBJETIVO DO PROJETO]</dd>
+              <dt>Tecnologias</dt>
+              <dd>[TECNOLOGIAS UTILIZADAS]</dd>
+            </dl>
+            <p>[DESCRIÇÃO BREVE: o que o projeto faz, qual foi a sua parte e o que você aprendeu.]</p>
+            <div class="project-links">
+              <a href="[LINK DO REPOSITÓRIO]">Repositório</a>
+              <a href="[LINK DA DEMONSTRAÇÃO]">Demonstração</a>
+            </div>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMAÇÃO ============ -->
+    <section id="formacao" class="section section-alt" aria-labelledby="formacao-titulo">
+      <div class="container formation-grid">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 — Formação</p>
+          <h2 id="formacao-titulo" class="section-title">Formação</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-status">Em andamento</span>
+            <h3>Bacharelado em Ciência da Computação</h3>
+            <p class="timeline-inst">[INSTITUIÇÃO]</p>
+            <p class="timeline-period">[PERÍODO]</p>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-status timeline-status-muted">Curso técnico</span>
+            <h3>Técnico em Informática</h3>
+            <p class="timeline-inst">[INSTITUIÇÃO]</p>
+            <p class="timeline-period">[PERÍODO]</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section id="contato" class="section" aria-labelledby="contato-titulo">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">05 — Contato</p>
+          <h2 id="contato-titulo" class="section-title">Vamos conversar?</h2>
+          <p class="contact-lead">
+            Estou aberto a oportunidades de estágio em TI. Fale comigo por qualquer um destes canais.
+          </p>
+
+          <!--
+            COMO PREENCHER: troque os marcadores pelos seus links.
+            WhatsApp: use o formato https://wa.me/55DDDNUMERO (só números, com o código do país).
+            data-color aceita um nome (blue, purple, red, indigo, orange, green, teal,
+            pink, graphite, silver) ou qualquer cor/gradiente CSS.
+          -->
+          <div class="social-icons" data-glass-icons aria-label="Redes sociais">
+            <a href="[LINK DO GITHUB]" target="_blank" rel="noreferrer" aria-label="GitHub" data-color="graphite">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>
+              <span class="social-label">GitHub</span>
+            </a>
+            <a href="[LINK DO LINKEDIN]" target="_blank" rel="noreferrer" aria-label="LinkedIn" data-color="linear-gradient(135deg, hsl(208, 90%, 56%), hsl(210, 100%, 34%))">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v11H4zM6 3.5a2.25 2.25 0 1 1 0 4.5 2.25 2.25 0 0 1 0-4.5ZM10.5 9h3.8v1.6c.6-1 1.9-1.9 3.7-1.9 3 0 3.5 2 3.5 4.6V20h-4v-6c0-1.4-.2-2.6-1.7-2.6-1.6 0-1.9 1.2-1.9 2.5V20h-3.4z" fill="currentColor"/></svg>
+              <span class="social-label">LinkedIn</span>
+            </a>
+            <a href="[LINK DO INSTAGRAM]" target="_blank" rel="noreferrer" aria-label="Instagram" data-color="linear-gradient(135deg, #feda75, #fa7e1e 30%, #d62976 60%, #962fbf 85%, #4f5bd5)">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+              <span class="social-label">Instagram</span>
+            </a>
+            <a href="[LINK DO WHATSAPP]" target="_blank" rel="noreferrer" aria-label="WhatsApp" data-color="linear-gradient(135deg, hsl(142, 70%, 54%), hsl(160, 85%, 30%))">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 8 19.4l-4.5 1.1Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.2 7.6c.3 0 .6 0 .8.5l.8 1.9c.1.3 0 .5-.1.7l-.6.7c-.1.2-.2.4 0 .6.6 1.1 1.5 2 2.6 2.6.2.1.4.1.6-.1l.7-.8c.2-.2.4-.3.7-.2l1.9.9c.3.1.5.3.4.6-.1 1.1-1 1.9-2.1 2-3.6.1-7.3-3.6-7.2-7.2.1-1.1.9-2 2-2.2h.4Z" fill="currentColor"/></svg>
+              <span class="social-label">WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="ano">2026</span> [SEU NOME]</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/terminal-rain.js" defer></script>
+  <script src="assets/js/card-swap.js" defer></script>
+  <script src="assets/js/glass-icons.js" defer></script>
+  <script src="assets/js/gooey-nav.js" defer></script>
+</body>
+</html>
