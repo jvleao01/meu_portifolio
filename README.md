@@ -2,8 +2,7 @@
 
 Portfólio pessoal de estudante de Ciência da Computação, feito para apresentar meus conhecimentos e projetos em candidaturas a estágio na área de TI.
 
-🔗 **Demonstração:** [LINK DA DEMONSTRAÇÃO]
-
+🔗 **Demonstração:** https://meuportifolio-green-chi.vercel.app/
 ---
 
 ## Sobre o projeto
